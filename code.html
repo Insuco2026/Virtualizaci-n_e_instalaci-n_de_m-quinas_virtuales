@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-lowest": "#ffffff", "surface-container-highest": "#d5e3fc", "on-tertiary-fixed-variant": "#004e5c", "surface-container-low": "#eff4ff", "inverse-primary": "#bec6e0", "primary-container": "#131b2e", "background": "#f8f9ff", "tertiary-fixed": "#acedff", "on-surface": "#0d1c2e", "surface": "#f8f9ff", "surface-bright": "#f8f9ff", "on-secondary-fixed-variant": "#004b73", "surface-dim": "#ccdbf3", "secondary-fixed": "#cce5ff", "on-error": "#ffffff", "tertiary-container": "#001f26", "secondary-container": "#5bb8fe", "surface-variant": "#d5e3fc", "on-tertiary-container": "#0090a9", "outline-variant": "#c6c6cd", "tertiary-fixed-dim": "#4cd7f6", "error-container": "#ffdad6", "on-secondary-container": "#00476e", "on-secondary-fixed": "#001d31", "secondary": "#006398", "on-primary": "#ffffff", "tertiary": "#000000", "on-surface-variant": "#45464d", "on-tertiary-fixed": "#001f26", "surface-tint": "#565e74", "on-tertiary": "#ffffff", "outline": "#76777d", "inverse-surface": "#233144", "surface-container-high": "#dce9ff", "on-secondary": "#ffffff", "on-error-container": "#93000a", "on-primary-fixed-variant": "#3f465c", "primary-fixed": "#dae2fd", "inverse-on-surface": "#eaf1ff", "surface-container": "#e6eeff", "primary-fixed-dim": "#bec6e0", "on-primary-fixed": "#131b2e", "on-primary-container": "#7c839b", "error": "#ba1a1a", "primary": "#000000", "secondary-fixed-dim": "#93ccff", "on-background": "#0d1c2e" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.5rem", "margin-desktop": "2.5rem", "margin-tablet": "1.5rem", "margin": "1rem", "gutter": "1.25rem", "space-sm": "0.5rem", "space-md": "1rem", "space-xl": "2.5rem", "space-xs": "0.25rem", "gutter-desktop": "1.5rem" }, "fontFamily": { "headline-lg-mobile": [ "Space Grotesk" ], "body-md": [ "Hanken Grotesk" ], "body-sm": [ "Hanken Grotesk" ], "headline-sm": [ "Space Grotesk" ], "label-code": [ "JetBrains Mono" ], "headline-md": [ "Space Grotesk" ], "display-hero": [ "Space Grotesk" ], "headline-lg": [ "Space Grotesk" ], "label-spec": [ "JetBrains Mono" ], "body-lg": [ "Hanken Grotesk" ], "ui-action": [ "Hanken Grotesk" ], "display-hero-mobile": [ "Space Grotesk" ] }, "fontSize": { "headline-lg-mobile": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-md": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "headline-sm": [ "18px", { "lineHeight": "24px", "fontWeight": "600" } ], "label-code": [ "13px", { "lineHeight": "18px", "letterSpacing": "-0.01em", "fontWeight": "500" } ], "headline-md": [ "22px", { "lineHeight": "28px", "fontWeight": "600" } ], "display-hero": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "700" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-spec": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "body-lg": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "ui-action": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "display-hero-mobile": [ "30px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface text-on-surface font-body-md"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-gutter-desktop mx-auto flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md min-w-0"><div class="flex items-center gap-space-xs"><div class="w-9 h-9 rounded bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-secondary-fixed text-[20px]">deployed_code</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">VirtualBox Lab</span><span class="font-label-spec text-label-spec uppercase px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-semibold">v7.0.x</span></div><span class="font-label-code text-label-code text-on-surface-variant truncate hidden sm:inline">3.º Medio TP • Sistemas Operativos (OA1/AE1 - Criterio 1.1)</span></div></div></div><nav class="hidden xl:flex items-center gap-1 overflow-x-auto py-1 px-space-xs" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-sm"><a aria-current="page" class="px-space-xs py-1 rounded transition-colors whitespace-nowrap bg-primary-container text-on-primary font-semibold shadow-sm" data-path="inicio" href="#">1. Inicio</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="introduccion" href="#">2. Introducción</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="objetivos" href="#">3. Objetivos</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="fundamentos" href="#">4. Fundamentos</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="herramientas" href="#">5. Herramientas</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="tutorial" href="#">6. Tutorial</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="laboratorio" href="#">7. Laboratorio</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="evidencias" href="#">8. Evidencias</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="diagnostico" href="#">9. Diagnóstico</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="evaluacion" href="#">10. Evaluación</a><a class="font-ui-action text-ui-action px-space-xs py-1 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="bibliografia" href="#">11. Bibliografía</a></nav><div class="flex items-center gap-space-sm flex-shrink-0"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container text-on-surface"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-spec text-label-spec uppercase font-bold text-secondary">LAB ACTIVE</span></div><div class="hidden lg:flex flex-col items-end"><span class="font-label-code text-label-code font-bold text-on-surface">Grupo 2: Javier &amp; Samir</span><span class="font-label-spec text-label-spec text-on-surface-variant uppercase">Entorno Local VM-01</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- ========================================== -->
+<!-- 1. SECCIÓN INICIO (#inicio)               -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low px-gutter-desktop py-space-xl scroll-mt-24" id="inicio">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-xl">
+<!-- Top Badges / Context Indicator -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-1 rounded bg-primary text-on-primary font-bold">MINEDUC TP</span>
+<span class="font-label-spec text-label-spec uppercase px-2 py-1 rounded bg-secondary-container text-on-secondary-container font-semibold">OA1 / AE1 — Criterio 1.1</span>
+<span class="font-label-spec text-label-spec uppercase px-2 py-1 rounded bg-surface-container-highest text-secondary font-semibold">Oracle VM v7.0.x</span>
+</div>
+<div class="flex items-center gap-space-xs font-label-code text-label-code text-on-surface-variant">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+<span>Nodo: Host-01 [Intel VT-x / AMD-V OK]</span>
+</div>
+</div>
+<!-- Hero Main Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase tracking-wider text-secondary font-bold">Especialidad de Programación • Sistemas Operativos</span>
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight">
+              VirtualBox Lab <span class="text-secondary font-light">—</span> Guía de Virtualización y Máquinas Virtuales
+            </h1>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+            Entorno técnico de aprendizaje aplicado para el despliegue seguro, particionamiento de recursos de hardware y configuración de topologías de red mediante hipervisores de Tipo 2.
+          </p>
+<!-- Team identity banner -->
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded bg-primary-container text-secondary-fixed flex items-center justify-center font-headline-sm">
+<span class="material-symbols-outlined text-[22px]">terminal</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Grupo 2 — Javier &amp; Samir</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">3.º Medio Programación • Formación Técnico Profesional</span>
+</div>
+</div>
+<div class="flex items-center gap-1 font-label-code text-label-code text-secondary bg-surface-container-high px-2 py-1 rounded">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>Laboratorio Verificado</span>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+<a class="font-ui-action text-ui-action px-space-md py-2.5 rounded bg-primary text-on-primary hover:bg-primary-container transition-all flex items-center gap-space-xs shadow-sm" href="#tutorial">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Iniciar Tutorial Paso a Paso</span>
+</a>
+<a class="font-ui-action text-ui-action px-space-md py-2.5 rounded bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-all flex items-center gap-space-xs" href="#laboratorio">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>Simulador de Laboratorio</span>
+</a>
+<a class="font-ui-action text-ui-action px-space-md py-2.5 rounded bg-surface-container-lowest text-secondary hover:bg-surface-container transition-all flex items-center gap-space-xs shadow-sm" href="#evaluacion">
+<span class="material-symbols-outlined text-[18px]">quiz</span>
+<span>Test de Autoevaluación</span>
+</a>
+</div>
+</div>
+<!-- Terminal Quick Overview Card -->
+<div class="lg:col-span-4 flex flex-col rounded bg-primary-container text-on-primary p-space-md shadow-md">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm bg-inverse-surface/40 p-2 rounded">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-error inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-secondary-container inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary-fixed inline-block"></span>
+</div>
+<span class="font-label-code text-label-code text-on-primary-container">vboxmanage --version</span>
+</div>
+<div class="font-label-code text-label-code text-secondary-fixed flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-on-primary-container">Hypervisor Core:</span>
+<span class="font-bold">VirtualBox 7.0.18 r162988</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-primary-container">CPU Hardware Virt:</span>
+<span class="text-secondary-container font-bold">Enabled (VT-x / AMD-V)</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-primary-container">VDI Allocation:</span>
+<span class="font-bold">Dynamic Sparse (25.00 GB)</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-primary-container">Default Guest OS:</span>
+<span class="font-bold">Ubuntu 24.04 LTS (x86_64)</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-primary-container">Active NIC Mode:</span>
+<span class="text-tertiary-fixed font-bold">Bridged / NAT Switchable</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-inverse-surface/30 p-2 rounded flex items-center justify-between font-label-spec text-label-spec">
+<span class="text-on-primary-container uppercase">ESTADO DE SESIÓN</span>
+<span class="px-2 py-0.5 rounded bg-secondary text-on-secondary font-bold">SYNCHRONIZED</span>
+</div>
+</div>
+</div>
+<!-- Quick Metrics Ribbon -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm">
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="font-label-spec text-label-spec text-on-surface-variant uppercase">Estructura Modular</span>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface mt-1">11</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Secciones Técnicas Guiadas</span>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="font-label-spec text-label-spec text-secondary uppercase">Tipo de Hipervisor</span>
+<span class="font-headline-lg text-headline-lg font-bold text-secondary mt-1">Tipo 2</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hosted sobre OS Anfitrión</span>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="font-label-spec text-label-spec text-on-surface-variant uppercase">Protocolo CPU</span>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface mt-1">VT-x / AMD-V</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Activación vía Firmware BIOS</span>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="font-label-spec text-label-spec text-on-surface-variant uppercase">Metodología</span>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface mt-1">100%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Práctico, Valorable &amp; TP</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 2. SECCIÓN INTRODUCCIÓN (#introduccion)   -->
+<!-- ========================================== -->
+<section class="w-full bg-surface px-gutter-desktop py-space-xl scroll-mt-24" id="introduccion">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-secondary font-bold">Módulo 02</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Conceptualización y Caso de Uso</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Introducción a la Virtualización de Sistemas</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          La virtualización es una capa de abstracción de software que desacopla el hardware físico de los sistemas operativos y aplicaciones, permitiendo la ejecución concurrente de múltiples plataformas aisladas en un único equipo anfitrión.
+        </p>
+</div>
+<!-- 4 Pillars for IT Students Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:translate-y-[-2px] transition-transform">
+<div class="w-10 h-10 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">shield</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sandbox &amp; Pruebas Seguras</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Aísla completamente el sistema anfitrión. Permite ejecutar código experimental, análisis forense de malware y pruebas de configuración sin poner en riesgo el sistema operativo principal ni los datos del usuario.
+          </p>
+<div class="mt-auto pt-space-xs">
+<span class="font-label-spec text-label-spec uppercase text-secondary font-semibold">Aislamiento de Kernel</span>
+</div>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:translate-y-[-2px] transition-transform">
+<div class="w-10 h-10 rounded bg-surface-container-high text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">history</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Uso Crítico de Snapshots</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Las instantáneas capturan el estado completo de la memoria RAM y el disco virtual en un instante de tiempo. Si una actualización de software o comando falla, el sistema se restaura a su estado funcional en segundos.
+          </p>
+<div class="mt-auto pt-space-xs">
+<span class="font-label-spec text-label-spec uppercase text-secondary font-semibold">Control de Versiones en SO</span>
+</div>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:translate-y-[-2px] transition-transform">
+<div class="w-10 h-10 rounded bg-surface-container-high text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">energy_savings_leaf</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Eficiencia de Hardware</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Consolidación de múltiples servidores o entornos en una sola máquina física. Reduce radicalmente los costos de adquisición de equipos, consumo eléctrico y huella térmica en centros de datos educativos y empresariales.
+          </p>
+<div class="mt-auto pt-space-xs">
+<span class="font-label-spec text-label-spec uppercase text-secondary font-semibold">TCO &amp; Racionalización</span>
+</div>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:translate-y-[-2px] transition-transform">
+<div class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">layers</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Entornos Homogéneos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Para un desarrollador, garantiza paridad entre desarrollo, pruebas y producción. Una máquina virtual creada en VirtualBox puede migrarse a servidores de laboratorio manteniendo idénticas librerías y dependencias.
+          </p>
+<div class="mt-auto pt-space-xs">
+<span class="font-label-spec text-label-spec uppercase text-secondary font-semibold">Paridad de Despliegue</span>
+</div>
+</div>
+</div>
+<!-- Quote / Focus Callout -->
+<div class="p-space-md rounded bg-surface-container flex flex-col sm:flex-row items-center gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[36px] flex-shrink-0">info</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Concepto Clave: Máquina Virtual (VM)</span>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Una Máquina Virtual es un contenedor de software que ejecuta su propio sistema operativo y aplicaciones como si fuera un equipo físico independiente. Posee su propio CPU virtual (vCPU), memoria RAM virtualizada, interfaz de red emulada y disco duro digital (.vdi).
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 3. SECCIÓN OBJETIVOS (#objetivos)         -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low px-gutter-desktop py-space-xl scroll-mt-24" id="objetivos">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-primary text-on-primary font-bold">Mineduc Chile</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Matriz Curricular Técnico Profesional</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Objetivos de Aprendizaje &amp; Criterio 1.1</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Alineación formativa obligatoria para la Especialidad de Programación (3.º Medio TP) en el módulo de Instalación y Configuración de Sistemas Operativos.
+        </p>
+</div>
+<!-- Curricular Mapping Bento -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Curricular Goals Core -->
+<div class="lg:col-span-5 p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold">OA1 / AE1</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Objetivo de Aprendizaje</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Instalar y configurar sistemas operativos monousuario y multiusuario, evaluando requerimientos técnicos, de hardware y de conectividad según las necesidades de la organización y buenas prácticas de seguridad informática.
+          </p>
+<div class="p-space-sm rounded bg-surface-container flex flex-col gap-1">
+<span class="font-label-spec text-label-spec text-secondary uppercase font-bold">Criterio de Evaluación 1.1</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Instala y configura máquinas virtuales para soportar múltiples sistemas operativos de forma eficiente, controlando la asignación de hardware y validando la conectividad de red.
+            </p>
+</div>
+<div class="mt-auto flex items-center justify-between text-on-surface-variant font-label-code text-label-code pt-space-xs">
+<span>Rigor Curricular: Alto</span>
+<span>Evaluación: Rúbrica Práctica</span>
+</div>
+</div>
+<!-- Student Outcomes Checklist -->
+<div class="lg:col-span-7 p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Competencias Técnicas Específicas del Alumno</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Al finalizar este laboratorio práctico, el estudiante de 3.º Medio será capaz de ejecutar y certificar:
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="p-space-sm rounded bg-surface-container-low flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5">check_circle</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Diagnóstico de CPU</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Verificación de extensiones VT-x / AMD-V activas en BIOS.</span>
+</div>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5">check_circle</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Particionado de Memoria</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cálculo proporcional de RAM sin asfixiar al sistema Host.</span>
+</div>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5">check_circle</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Aprovisionamiento VDI</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Creación de almacenamiento dinámico de 25 GB en bus SATA.</span>
+</div>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5">check_circle</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Topología de Red Virtual</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Configuración de modos NAT, Puente y Red Interna.</span>
+</div>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5">check_circle</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Optimización de Drivers</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Compilación de Guest Additions para redimensionamiento y clip.</span>
+</div>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5">check_circle</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Gestión de Instantáneas</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Creación y restauración de Snapshots previos a instalaciones.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 4. SECCIÓN FUNDAMENTOS TÉCNICOS (#fundamentos) -->
+<!-- ========================================== -->
+<section class="w-full bg-surface px-gutter-desktop py-space-xl scroll-mt-24" id="fundamentos">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-secondary font-bold">Módulo 04</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Arquitectura y Componentes</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Fundamentos Técnicos de Virtualización</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Comprender las capas de abstracción física y lógica es fundamental para evitar cuellos de botella y fallos de hipervisor.
+        </p>
+</div>
+<!-- Comparative Architecture: Type 1 vs Type 2 Hypervisors -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-md">
+<!-- Type 1 Bare Metal -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">Hipervisor Tipo 1 (Bare-Metal)</span>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-semibold">Datacenter / Enterprise</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Se ejecuta directamente sobre el silicio y hardware físico del servidor sin ningún sistema operativo intermediario. Menor latencia, máxima eficiencia de I/O.
+          </p>
+<!-- Type 1 Layer Stack -->
+<div class="flex flex-col gap-1.5 p-space-sm rounded bg-surface-container-low font-label-code text-label-code text-center">
+<div class="p-2 rounded bg-surface-container-highest text-on-surface font-bold">Máquinas Virtuales Invitadas (Guest OS: Linux, Windows Server)</div>
+<div class="p-2 rounded bg-primary text-on-primary font-bold">Hipervisor Tipo 1 (Proxmox VE, VMware ESXi, KVM)</div>
+<div class="p-2 rounded bg-primary-container text-secondary-fixed font-bold">Hardware Físico del Servidor (CPU, RAM, Discos, NIC)</div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ejemplos: Proxmox VE, VMware ESXi, Microsoft Hyper-V Server.</span>
+</div>
+<!-- Type 2 Hosted (Focus VirtualBox) -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">Hipervisor Tipo 2 (Hosted — VirtualBox)</span>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold">Entorno de Práctica</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Se ejecuta como una aplicación ordinaria dentro de un Sistema Operativo Anfitrión (Host OS). El hipervisor gestiona llamadas al kernel para solicitar memoria y tiempo de CPU.
+          </p>
+<!-- Type 2 Layer Stack -->
+<div class="flex flex-col gap-1.5 p-space-sm rounded bg-surface-container-low font-label-code text-label-code text-center">
+<div class="p-2 rounded bg-surface-container-highest text-on-surface font-bold">Máquinas Virtuales Invitadas (Guest OS: Ubuntu 24.04 LTS)</div>
+<div class="p-2 rounded bg-secondary text-on-secondary font-bold">Hipervisor Tipo 2 (Oracle VM VirtualBox 7.x)</div>
+<div class="p-2 rounded bg-primary text-on-primary font-bold">Sistema Operativo Anfitrión (Windows 11 / macOS / Ubuntu Host)</div>
+<div class="p-2 rounded bg-primary-container text-secondary-fixed font-bold">Hardware Físico (Intel VT-x / AMD-V habilitado en BIOS)</div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ejemplos: Oracle VM VirtualBox, VMware Workstation Player.</span>
+</div>
+</div>
+<!-- Core Technical Components -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-secondary text-[24px]">memory</span>
+<span class="font-label-spec text-label-spec uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary font-bold">CPU</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Intel VT-x &amp; AMD-V</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Conjuntos de instrucciones en el silicio que permiten al hipervisor ejecutar llamadas priviliegiadas del Guest OS de 64 bits sin emulación lenta por software.
+          </p>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-secondary text-[24px]">storage</span>
+<span class="font-label-spec text-label-spec uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary font-bold">RAM</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Regla de Oro de RAM</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Zona Verde vs Zona Roja: Jamás superar el 50% de la memoria física del host. Asignar más del umbral genera paginación masiva en disco y congelamiento total del PC.
+          </p>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-secondary text-[24px]">hard_drive</span>
+<span class="font-label-spec text-label-spec uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary font-bold">DISCO</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Formato VDI Dinámico</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            VirtualBox Disk Image (.vdi). La reserva dinámica crece progresivamente según los datos reales guardados por la VM, sin ocupar los 25 GB de inmediato en el SSD anfitrión.
+          </p>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-secondary text-[24px]">album</span>
+<span class="font-label-spec text-label-spec uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary font-bold">ÓPTICO</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Imagen ISO Digital</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Archivo que emula un disco compacto con el instalador oficial del sistema operativo. Se monta directamente en la unidad virtual de almacenamiento óptico IDE/SATA.
+          </p>
+</div>
+</div>
+<!-- Network Topologies Deep Dive -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-spec text-label-spec uppercase text-secondary font-bold">Comunicaciones Virtuales</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Topologías y Modos de Adaptador de Red</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            VirtualBox ofrece múltiples modalidades para conectar la tarjeta de interfaz de red virtual (vNIC) de la máquina invitada:
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-md rounded bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code font-bold text-secondary">MODO: NAT</span>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-on-surface">Por Defecto</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Network Address Translation</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              El hipervisor actúa como un enrutador privado. La VM puede navegar por Internet sin restricciones, pero ningún equipo de la red física externa puede conectarse a la VM de forma directa.
+            </p>
+<div class="p-2 rounded bg-surface-container font-label-code text-label-code text-on-surface-variant text-[12px]">
+              VM IP: 10.0.2.15/24<br/>Gateway: 10.0.2.2
+            </div>
+</div>
+<div class="p-space-md rounded bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code font-bold text-secondary">MODO: BRIDGED</span>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-on-surface">Laboratorio Servidor</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Adaptador Puente</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              La vNIC se enlaza directamente a la placa de red física del Host. El router del colegio u hogar le asigna una IP propia en el mismo rango de la red LAN (192.168.1.x), visible para todos.
+            </p>
+<div class="p-2 rounded bg-surface-container font-label-code text-label-code text-on-surface-variant text-[12px]">
+              VM IP: 192.168.1.145/24<br/>Router DHCP Real
+            </div>
+</div>
+<div class="p-space-md rounded bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code font-bold text-secondary">MODO: INTNET</span>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-on-surface">Seguridad Aislada</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Red Interna</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Red privada estricta sin acceso a Internet ni comunicación con el Host. Solo las máquinas virtuales asociadas al mismo identificador interno pueden verse entre sí.
+            </p>
+<div class="p-2 rounded bg-surface-container font-label-code text-label-code text-on-surface-variant text-[12px]">
+              VM1 ↔ VM2 exclusivamente<br/>Sin fuga de tráfico exterior
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 5. SECCIÓN HERRAMIENTAS (#herramientas)   -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low px-gutter-desktop py-space-xl scroll-mt-24" id="herramientas">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-secondary font-bold">Módulo 05</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Stack de Software y Descargas Oficiales</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Kit de Herramientas y Requerimientos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Componentes de software homologados para el laboratorio de virtualización de 3.º Medio Técnico Profesional.
+        </p>
+</div>
+<!-- Tools Table -->
+<div class="w-full overflow-x-auto rounded bg-surface-container-lowest shadow-sm">
+<table class="w-full text-left font-body-md text-body-md border-collapse">
+<thead>
+<tr class="bg-surface-container text-on-surface font-headline-sm text-headline-sm">
+<th class="p-space-md">Herramienta / Recurso</th>
+<th class="p-space-md">Versión Homologada</th>
+<th class="p-space-md">Propósito Técnico</th>
+<th class="p-space-md">Licenciamiento</th>
+<th class="p-space-md">Estado</th>
+</tr>
+</thead>
+<tbody class="divide-y-0">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-semibold text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">layers</span>
+                Oracle VM VirtualBox
+              </td>
+<td class="p-space-md font-label-code text-label-code">7.0.x (x86_64)</td>
+<td class="p-space-md text-on-surface-variant">Hipervisor Tipo 2 para Windows/Linux/macOS</td>
+<td class="p-space-md font-label-spec text-label-spec">GPLv2 (Open Source)</td>
+<td class="p-space-md"><span class="px-2 py-0.5 rounded bg-surface-container-highest text-secondary font-label-spec text-label-spec font-bold uppercase">Base Requerida</span></td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-semibold text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">extension</span>
+                VirtualBox Extension Pack
+              </td>
+<td class="p-space-md font-label-code text-label-code">Misma que versión base</td>
+<td class="p-space-md text-on-surface-variant">Controladores USB 2.0/3.0, cifrado AES, VRDP y arranque NVMe</td>
+<td class="p-space-md font-label-spec text-label-spec">PUEL (Uso Educativo Gratuito)</td>
+<td class="p-space-md"><span class="px-2 py-0.5 rounded bg-surface-container-highest text-secondary font-label-spec text-label-spec font-bold uppercase">Recomendado</span></td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-semibold text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">terminal</span>
+                Ubuntu Desktop LTS (.iso)
+              </td>
+<td class="p-space-md font-label-code text-label-code">24.04 LTS (Noble Numbat)</td>
+<td class="p-space-md text-on-surface-variant">Sistema operativo invitado con kernel Linux 6.8</td>
+<td class="p-space-md font-label-spec text-label-spec">Open Source / FSF</td>
+<td class="p-space-md"><span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-spec text-label-spec font-bold uppercase">ISO Oficial Lab</span></td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-semibold text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">settings_system_daydream</span>
+                BIOS / UEFI Firmware
+              </td>
+<td class="p-space-md font-label-code text-label-code">Placa Base Host</td>
+<td class="p-space-md text-on-surface-variant">Habilitación de registros MSR para SVM / VT-x</td>
+<td class="p-space-md font-label-spec text-label-spec">Firmware Fabricante</td>
+<td class="p-space-md"><span class="px-2 py-0.5 rounded bg-primary text-on-primary font-label-spec text-label-spec font-bold uppercase">Crítico Previo</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Resource Spec Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">Requisitos Mínimos (Host)</span>
+<ul class="font-body-sm text-body-sm text-on-surface-variant list-disc list-inside flex flex-col gap-1">
+<li>CPU x86_64 con soporte de virtualización física.</li>
+<li>8 GB de memoria RAM física total instalada.</li>
+<li>40 GB de espacio libre en SSD/HDD para VDIs e ISOs.</li>
+<li>Windows 10/11, macOS Intel/Apple Silicon o Linux.</li>
+</ul>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">Verificación de Integridad</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Antes de montar la imagen en la máquina virtual, valida siempre el checksum SHA-256 para evitar errores de corrupción durante el particionado.
+          </p>
+<div class="p-2 rounded bg-surface-container font-label-code text-label-code text-on-surface-variant text-[11px] break-all">
+            CertUtil -hashfile ubuntu.iso SHA256
+          </div>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">Manual Oficial Oracle</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Guía de referencia estándar de arquitectura de hipervisores y comandos CLI vboxmanage para automatización de scripting de infraestructura.
+          </p>
+<span class="font-label-code text-label-code text-secondary">VirtualBox 7.0 User Guide (PDF)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 6. SECCIÓN TUTORIAL PASO A PASO (#tutorial)-->
+<!-- ========================================== -->
+<section class="w-full bg-surface px-gutter-desktop py-space-xl scroll-mt-24" id="tutorial">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold">Módulo 06</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Procedimiento Técnico Riguroso</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Guía de Despliegue en 7 Pasos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Protocolo secuencial para levantar una máquina virtual funcional cumpliendo con los estándares de balance de recursos del Criterio 1.1.
+        </p>
+</div>
+<!-- Stepper Continuous Container -->
+<div class="flex flex-col gap-space-md">
+<!-- Paso 1 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col md:flex-row gap-space-md">
+<div class="flex md:flex-col items-center gap-space-xs flex-shrink-0">
+<span class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center font-headline-sm">01</span>
+<span class="font-label-spec text-label-spec uppercase text-on-surface-variant">FIRMWARE</span>
+</div>
+<div class="flex flex-col gap-space-xs flex-1">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface">Verificación y Activación en BIOS/UEFI</h3>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-secondary font-bold">Intel VT-x / AMD SVM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Reinicia el equipo físico y pulsa repetidamente la tecla designada (<kbd class="px-1.5 py-0.5 bg-surface-container rounded font-label-code text-label-code">F2</kbd>, <kbd class="px-1.5 py-0.5 bg-surface-container rounded font-label-code text-label-code">DEL</kbd> o <kbd class="px-1.5 py-0.5 bg-surface-container rounded font-label-code text-label-code">F10</kbd>). Navega a la pestaña <strong class="text-on-surface">Advanced</strong> &gt; <strong class="text-on-surface">CPU Configuration</strong> y comprueba que la opción <strong class="text-on-surface">Intel Virtualization Technology</strong> o <strong class="text-on-surface">SVM Mode</strong> esté en <span class="font-label-code text-label-code text-secondary font-bold">[Enabled]</span>.
+            </p>
+<div class="p-space-sm rounded bg-surface-container-low font-label-code text-label-code text-on-surface flex items-center justify-between">
+<span>Validación en Windows: Task Manager &gt; Rendimiento &gt; CPU &gt; "Virtualización: Habilitado"</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+</div>
+</div>
+</div>
+<!-- Paso 2 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col md:flex-row gap-space-md">
+<div class="flex md:flex-col items-center gap-space-xs flex-shrink-0">
+<span class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center font-headline-sm">02</span>
+<span class="font-label-spec text-label-spec uppercase text-on-surface-variant">INSTALACIÓN</span>
+</div>
+<div class="flex flex-col gap-space-xs flex-1">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface">Instalación de Oracle VirtualBox &amp; Extension Pack</h3>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-secondary font-bold">Driver Virtual NIC</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Ejecuta el instalador <strong class="text-on-surface">VirtualBox-7.0.x-Win.exe</strong> con privilegios de Administrador. Acepta la advertencia temporal sobre la desconexión breve de la interfaz de red (necesaria para anclar los controladores virtuales del hipervisor). Al finalizar, haz doble clic sobre el paquete de extensiones para integrar el soporte USB 3.0 y protocolo VRDP.
+            </p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs">
+<span class="font-label-spec text-label-spec px-2 py-1 rounded bg-surface-container text-on-surface-variant">VirtualBox NDIS6 Bridged Driver</span>
+<span class="font-label-spec text-label-spec px-2 py-1 rounded bg-surface-container text-on-surface-variant">Host-Only Network Adapter</span>
+</div>
+</div>
+</div>
+<!-- Paso 3 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col md:flex-row gap-space-md">
+<div class="flex md:flex-col items-center gap-space-xs flex-shrink-0">
+<span class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center font-headline-sm">03</span>
+<span class="font-label-spec text-label-spec uppercase text-on-surface-variant">INTEGRIDAD</span>
+</div>
+<div class="flex flex-col gap-space-xs flex-1">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface">Descarga y Verificación Criptográfica de la ISO</h3>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-secondary font-bold">SHA-256 Checksum</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Descarga la imagen oficial <strong class="text-on-surface">ubuntu-24.04-desktop-amd64.iso</strong> desde el repositorio de Canonical. Antes de usarla, contrasta su hash con el manifest oficial para descartar descargas truncadas o inyecciones de red.
+            </p>
+<div class="p-space-sm rounded bg-primary-container text-on-primary font-label-code text-label-code text-[12px]">
+              # PowerShell:<br/>Get-FileHash -Path .\ubuntu-24.04-desktop-amd64.iso -Algorithm SHA256
+            </div>
+</div>
+</div>
+<!-- Paso 4 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col md:flex-row gap-space-md">
+<div class="flex md:flex-col items-center gap-space-xs flex-shrink-0">
+<span class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center font-headline-sm">04</span>
+<span class="font-label-spec text-label-spec uppercase text-on-surface-variant">ASISTENTE</span>
+</div>
+<div class="flex flex-col gap-space-xs flex-1">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface">Creación de la Máquina Virtual en el Gestor</h3>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-secondary font-bold">Metadata Profile</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              En VirtualBox, pulsa el botón <strong class="text-on-surface">"Nueva"</strong>. Define el nombre formal: <span class="font-label-code text-label-code text-secondary font-bold">G2_Ubuntu_Lab</span>. Especifica la carpeta de almacenamiento en tu disco secundario o SSD principal, selecciona Tipo: <strong class="text-on-surface">Linux</strong> y Versión: <strong class="text-on-surface">Ubuntu (64-bit)</strong>.
+            </p>
+<div class="p-space-sm rounded bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm">
+<strong class="text-on-surface">Nota:</strong> Marca la casilla "Omitir instalación desatendida" para dominar todo el proceso de particionamiento y configuración de usuarios en modo manual.
+            </div>
+</div>
+</div>
+<!-- Paso 5 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col md:flex-row gap-space-md">
+<div class="flex md:flex-col items-center gap-space-xs flex-shrink-0">
+<span class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center font-headline-sm">05</span>
+<span class="font-label-spec text-label-spec uppercase text-on-surface-variant">RECURSOS</span>
+</div>
+<div class="flex flex-col gap-space-xs flex-1">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface">Asignación Equilibrada de RAM, vCPU y Disco VDI</h3>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold">Regla del 50%</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Aplica rigurosamente la regla del semáforo: en una estación de 8 GB RAM, asigna <span class="font-label-code text-label-code text-secondary font-bold">4096 MB (4 GB)</span> manteniendo el slider dentro de la franja verde. Asigna <span class="font-label-code text-label-code text-secondary font-bold">2 vCPUs</span> físicas. Genera un disco virtual <strong class="text-on-surface">.VDI</strong> de <span class="font-label-code text-label-code text-secondary font-bold">25.00 GB</span> con modalidad de <strong class="text-on-surface">Reserva Dinámica</strong>.
+            </p>
+<div class="p-space-sm rounded bg-surface-container-low flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span>RAM Asignada: 4096 MB / 8192 MB (50%)</span>
+<span class="text-secondary font-bold">ZONA SEGURA VERDE</span>
+</div>
+<div class="w-full h-2 rounded bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary w-1/2"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Paso 6 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col md:flex-row gap-space-md">
+<div class="flex md:flex-col items-center gap-space-xs flex-shrink-0">
+<span class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center font-headline-sm">06</span>
+<span class="font-label-spec text-label-spec uppercase text-on-surface-variant">BOOTEADO</span>
+</div>
+<div class="flex flex-col gap-space-xs flex-1">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface">Montaje de ISO y Arranque de Instalación</h3>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-secondary font-bold">Bus SATA Óptico</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Dirígete a <strong class="text-on-surface">Configuración &gt; Almacenamiento</strong>. En el controlador SATA, selecciona la unidad de CD vacía y pulsa el icono de disco para elegir el archivo <span class="font-label-code text-label-code text-secondary">ubuntu-24.04-desktop-amd64.iso</span>. En <strong class="text-on-surface">Red</strong>, mantén inicialmente <strong class="text-on-surface">NAT</strong>. Enciende la máquina, selecciona el idioma y completa la instalación creando el usuario administrador del laboratorio.
+            </p>
+</div>
+</div>
+<!-- Paso 7 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col md:flex-row gap-space-md">
+<div class="flex md:flex-col items-center gap-space-xs flex-shrink-0">
+<span class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center font-headline-sm">07</span>
+<span class="font-label-spec text-label-spec uppercase text-on-surface-variant">POST-DEPLOY</span>
+</div>
+<div class="flex flex-col gap-space-xs flex-1">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface">Guest Additions y Creación del Snapshot Cero</h3>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold">Estado Base Golden</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Con Ubuntu iniciado, ve al menú superior de la ventana: <strong class="text-on-surface">Dispositivos &gt; Insertar imagen de CD de las Guest Additions</strong>. Ejecuta el script instalador para activar aceleración 3D, portapapeles compartido bidireccional y autoajuste de resolución de pantalla. Apaga limpiamente la VM y genera el Snapshot con la etiqueta: <span class="font-label-code text-label-code text-secondary font-bold">Snapshot_01_CleanInstall</span>.
+            </p>
+<div class="p-space-sm rounded bg-surface-container font-label-code text-label-code text-secondary flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px]">camera</span>
+<span>Snapshot guardado: Permite restaurar el laboratorio en 5 segundos ante cualquier contingencia.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 7. SECCIÓN LABORATORIO PRÁCTICO (#laboratorio) -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low px-gutter-desktop py-space-xl scroll-mt-24" id="laboratorio">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-primary text-on-primary font-bold">Módulo 07</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Simulador Interactivo de Hardware Virtual</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Laboratorio: Simulador y Validador de VM</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Experimenta ajustando los parámetros de tu máquina virtual virtualizada sobre un equipo anfitrión típico de laboratorio (8 GB RAM y 4 núcleos CPU). Evalúa si tu configuración es viable, arriesgada o crítica.
+        </p>
+</div>
+<!-- Simulator Split Console -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Controls Config Panel (Left 5 Cols) -->
+<div class="lg:col-span-5 p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">Panel de Parámetros VM</span>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-bold">Host: 8 GB / 4 Cores</span>
+</div>
+<!-- RAM Slider -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface font-semibold">Memoria RAM Asignada:</span>
+<span class="text-secondary font-bold" id="ramDisplayVal">4096 MB (4.0 GB)</span>
+</div>
+<input class="w-full accent-secondary cursor-pointer" id="ramInputSlider" max="8192" min="512" oninput="updateLabSimulation()" step="512" type="range" value="4096"/>
+<div class="flex justify-between font-label-spec text-label-spec text-on-surface-variant">
+<span>512 MB</span>
+<span class="text-secondary font-bold">4096 MB (Límite 50%)</span>
+<span class="text-error font-bold">8192 MB (Host Total)</span>
+</div>
+</div>
+<!-- vCPU Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-code text-label-code text-on-surface font-semibold" for="vcpuSelect">Núcleos de Procesador (vCPU):</label>
+<select class="p-2 rounded bg-surface-container font-label-code text-label-code text-on-surface outline-none" id="vcpuSelect" onchange="updateLabSimulation()">
+<option value="1">1 vCPU (Básico / Modesto)</option>
+<option selected="" value="2">2 vCPUs (Recomendado para Ubuntu 24.04)</option>
+<option value="3">3 vCPUs (Zona de Alerta - Sobrecarga Host)</option>
+<option value="4">4 vCPUs (100% de CPU Host - Peligro Congelamiento)</option>
+</select>
+</div>
+<!-- Disk Mode Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-code text-label-code text-on-surface font-semibold" for="diskTypeSelect">Tipo de Aprovisionamiento VDI:</label>
+<select class="p-2 rounded bg-surface-container font-label-code text-label-code text-on-surface outline-none" id="diskTypeSelect" onchange="updateLabSimulation()">
+<option selected="" value="dynamic">Reserva Dinámica (Crece bajo demanda - Eficiente)</option>
+<option value="fixed">Tamaño Fijo (Bloquea 25 GB de inmediato)</option>
+</select>
+</div>
+<!-- Network Adapter Mode -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-code text-label-code text-on-surface font-semibold" for="netModeSelect">Modo de Red Virtual:</label>
+<select class="p-2 rounded bg-surface-container font-label-code text-label-code text-on-surface outline-none" id="netModeSelect" onchange="updateLabSimulation()">
+<option selected="" value="nat">NAT (Salida a Internet aislada sin visibilidad LAN)</option>
+<option value="bridged">Adaptador Puente (IP propia en router físico LAN)</option>
+<option value="internal">Red Interna (Aislamiento total sin salida a Internet)</option>
+</select>
+</div>
+<button class="font-ui-action text-ui-action mt-space-sm p-3 rounded bg-primary text-on-primary hover:bg-primary-container transition-all flex items-center justify-center gap-space-xs shadow-sm" onclick="runSimulatedDiagnostics()" type="button">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+<span>Verificar Configuración Técnica</span>
+</button>
+</div>
+<!-- Terminal Output & Diagnostics Report (Right 7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Diagnosis Verdict Card -->
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex items-start gap-space-md transition-all" id="simVerdictCard">
+<div class="w-12 h-12 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0" id="verdictIconWrap">
+<span class="material-symbols-outlined text-[28px]" id="verdictIcon">check_circle</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface" id="verdictTitle">Configuración Óptima (Cumple Criterio 1.1)</span>
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-secondary font-bold" id="verdictBadge">ESTABLE</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant" id="verdictDesc">
+                La memoria RAM está equilibrada exactamente al 50%, permitiendo que el sistema anfitrión mantenga la fluidez de sus procesos mientras que Ubuntu 24.04 dispone de holgura para compilar y ejecutar servicios.
+              </p>
+</div>
+</div>
+<!-- Live Virtual Console -->
+<div class="flex flex-col rounded bg-primary-container text-on-primary shadow-md overflow-hidden flex-1 min-h-[300px]">
+<div class="px-space-md py-2.5 bg-inverse-surface/50 flex items-center justify-between">
+<div class="flex items-center gap-space-xs font-label-code text-label-code text-on-primary-container">
+<span class="material-symbols-outlined text-[16px] text-secondary">computer</span>
+<span>Consola de Telemetría VM: tty1 [VBoxSysLog]</span>
+</div>
+<span class="font-label-spec text-label-spec text-secondary-container uppercase">ONLINE</span>
+</div>
+<div class="p-space-md font-label-code text-label-code text-[12px] flex flex-col gap-1 overflow-y-auto max-h-[320px] text-on-primary" id="consoleTerminalLog">
+<span class="text-on-primary-container">[ 0.000000] Linux version 6.8.0-31-generic (buildd@bos02-arm64-073)</span>
+<span class="text-on-primary-container">[ 0.000012] Hypervisor detected: KVM/VirtualBox x86_64</span>
+<span class="text-secondary-fixed">[ 0.124892] Memory Allocated: 4096 MB mapped from Host physical pool</span>
+<span class="text-secondary-fixed">[ 0.201402] smp: Brought up 1 node, 2 CPUs</span>
+<span class="text-on-primary">[ 0.450123] ahci 0000:00:1f.2: AHCI 0001.0300 32 slots 1 ports 6 Gbps</span>
+<span class="text-on-primary">[ 0.512940] scsi 0:0:0:0: Direct-Access ATA VBOX HARDDISK 1.0 PQ: 0 ANSI: 5</span>
+<span class="text-secondary-container">[ 1.204561] eth0: e1000 link up, 1000Mbps, full duplex [Mode: NAT]</span>
+<span class="text-tertiary-fixed">[ 1.218902] IPv4: 10.0.2.15/24 via gateway 10.0.2.2</span>
+<span class="text-secondary-container">[ 2.012340] ping -c 1 8.8.8.8: 64 bytes from 8.8.8.8: icmp_seq=1 ttl=115 time=14.2 ms</span>
+<span class="text-on-primary font-bold mt-2">&gt; Status: VM lista para trabajo de desarrollo técnico.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 8. SECCIÓN EVIDENCIAS (#evidencias)       -->
+<!-- ========================================== -->
+<section class="w-full bg-surface px-gutter-desktop py-space-xl scroll-mt-24" id="evidencias">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-secondary font-bold">Módulo 08</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Evidencias Técnicas Reales de Despliegue</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Galería de Evidencias de Laboratorio</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Registros fotográficos y capturas técnicas del despliegue realizado por el Grupo 2 (Javier &amp; Samir), evidenciando el cumplimiento íntegro del Criterio de Evaluación 1.1.
+        </p>
+</div>
+<!-- Evidence Mosaic -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Evidencia 1 -->
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container text-on-surface font-bold">Evidencia 01: Pestaña Sistema</span>
+<span class="font-label-code text-label-code text-secondary">4096 MB RAM / 2 vCPUs</span>
+</div>
+<div class="w-full h-56 rounded bg-surface-container flex flex-col justify-end p-space-md overflow-hidden relative" data-alt="Technical clean UI screenshot of Oracle VM VirtualBox System settings dialog showing motherboard base memory slider set exactly at 4096 MB inside the solid green safe zone, processor tab with 2 vCPUs, and VT-x hardware virtualization enabled with dark slate and cool gray theme." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD0v8DBRivE_SLCeKYa6ay7Vk_9PtmrNyFOqHwdW9W8H9BIAuQNVSkt08hVDFhVK9EbxmEXdbRJBMPLt1E-TlY6eR0zg3C7T6Vbe6o5_UNDWIe9Chnwbqy9tOJ5p-ctEGml3xrZz049BZSv6cc41DW8XlNXlyUWb7woyZGnVhxPnHCKv07xZL50kcmg0YFIUbQjJM8RYRRO8M69aCYWK-XUyjUv8MEuGHs1Lgtvxyk')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-primary-container/40 to-transparent"></div>
+<div class="relative z-10 flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-primary">Asignación de Memoria y Procesador</span>
+<span class="font-body-sm text-body-sm text-secondary-fixed">Slider ubicado en la zona verde sin sobrepasar el umbral crítico del 50%.</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Validación de la pestaña Sistema &gt; Placa Base y Procesador. Se asignaron 4 GB de RAM física y 2 núcleos al sistema invitado sin comprometer la estabilidad del sistema anfitrión Windows.
+          </p>
+</div>
+<!-- Evidencia 2 -->
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container text-on-surface font-bold">Evidencia 02: Almacenamiento</span>
+<span class="font-label-code text-label-code text-secondary">VDI 25 GB + ISO SATA</span>
+</div>
+<div class="w-full h-56 rounded bg-surface-container flex flex-col justify-end p-space-md overflow-hidden relative" data-alt="Screenshot of VirtualBox storage tree settings showing AHCI SATA controller connected to Ubuntu_VM.vdi virtual disk image file and the official Ubuntu 24.04 desktop ISO mounted in the optical virtual drive with crisp technical details." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCdtPXMpH6OXB5Je-XvvNZFvQZRPvbtHuGbPrRbVKaYLe9v0MJZIxOYh2ME9y95D5JbL1k--lDg6m0Ius-SyMxfhNsKmoH5_AFyYGt1LV1FU9H4UjMCVWXLh-FQGwxgMnOpmIxU8-K-J6uxSlA_o1CG5clyVapOVGpKU9yfJzqcntwi7W9xbf6hSoUJZ81i5OZnvW_FLJn6lHJjAmwziYUXkfHZNA_md-J6GSNJdzo')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-primary-container/40 to-transparent"></div>
+<div class="relative z-10 flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-primary">Árbol de Controladores de Disco</span>
+<span class="font-body-sm text-body-sm text-secondary-fixed">Controlador AHCI SATA con VDI de reserva dinámica e imagen ISO acoplada.</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Inspección del árbol de almacenamiento: unidad de disco rígido virtual <code class="font-label-code text-label-code">Ubuntu_VM.vdi</code> de 25 GB como puerto primario y el medio óptico listo para el primer arranque.
+          </p>
+</div>
+<!-- Evidencia 3 -->
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container text-on-surface font-bold">Evidencia 03: Pestaña Red</span>
+<span class="font-label-code text-label-code text-secondary">Modo Adaptador Puente</span>
+</div>
+<div class="w-full h-56 rounded bg-surface-container flex flex-col justify-end p-space-md overflow-hidden relative" data-alt="Technical screenshot of VirtualBox Network configuration tab displaying Adapter 1 enabled and attached to Bridged Adapter with Intel Wi-Fi or Realtek PCIe GbE Family Controller selected, promiscuous mode configured, and cable connected checked." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBfrMleskTzZc-LGa9AxxBo24wbO9aWj-DGQsHnnKDiD5IrWccD15wgeZb4bZCSLSPxYvJiYvqmzhHoE5lPidFo8pjayin1hYH74qXpaqP8vYPgjPt6u8CDRgiw_6OuXzmuvvJhYYiht0jNifB4NtRNGUtC5mXhva6YSLbH4fSimH6UDiCyVx-VEYgeivK0MvHCYK1lN4UTXBANTR4ljGPQTOH70AZgo1I_Ksn2P14')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-primary-container/40 to-transparent"></div>
+<div class="relative z-10 flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-primary">Conexión de Adaptador Puente</span>
+<span class="font-body-sm text-body-sm text-secondary-fixed">Enlace directo a la interfaz física inalámbrica / Ethernet del Host.</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Configuración de la vNIC para recibir dirección IP independiente mediante el servidor DHCP de la sala de cómputo, facilitando pruebas de servicios web SSH/HTTP.
+          </p>
+</div>
+<!-- Evidencia 4 -->
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container text-on-surface font-bold">Evidencia 04: VM en Ejecución</span>
+<span class="font-label-code text-label-code text-secondary">Terminal &amp; Ping OK</span>
+</div>
+<div class="w-full h-56 rounded bg-surface-container flex flex-col justify-end p-space-md overflow-hidden relative" data-alt="Full virtual machine workspace showing Ubuntu 24.04 desktop running smoothly inside VirtualBox with terminal window executing ip addr show and ping google.com with active internet response and Guest Additions seamless resolution." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAmaqd3KQMs5K6prkNPzM2dBVM9_zP4lwUINM-wnnuDsl3Ejj-JtadgFly_slM8zv0ZBHNHNvfQV0z1qjMEd4qBz_E2UhCkerUGfzdwXk6sk8VZiyOmhztKERl-PqKzMbY8s59JCbDJf-UGcVclYBcrl52RFjhEltNF8ESmGGSaUmsr2k6NJ4Sj_nlpziIX4P3uD9J9mXupDg1zIuI11xFrUq28hHIGkO13GN9aUmY')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-primary-container/40 to-transparent"></div>
+<div class="relative z-10 flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-primary">Sesión Activa &amp; Conectividad Validada</span>
+<span class="font-body-sm text-body-sm text-secondary-fixed">Terminal ejecutando 'ip a' y 'ping' con resolución de pantalla nativa.</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Máquina virtual totalmente operativa: se certifica la instalación correcta de las Guest Additions, comunicación bidireccional y navegación de paquetes por Internet.
+          </p>
+</div>
+</div>
+<!-- Checklist Certificate -->
+<div class="p-space-lg rounded bg-surface-container-low flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface">Validación de Desempeño Técnico</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Checklist formativo firmado por el equipo de laboratorio para revisión docente.</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm font-label-code text-label-code">
+<span class="px-3 py-1.5 rounded bg-surface-container-lowest text-on-surface shadow-sm">✓ RAM: 4 GB OK</span>
+<span class="px-3 py-1.5 rounded bg-surface-container-lowest text-on-surface shadow-sm">✓ VDI: 25 GB Dynamic</span>
+<span class="px-3 py-1.5 rounded bg-surface-container-lowest text-on-surface shadow-sm">✓ Guest Additions Compiladas</span>
+<span class="px-3 py-1.5 rounded bg-primary text-on-primary font-bold">Grupo 2: Aprobado 100%</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 9. SECCIÓN DIAGNÓSTICO (#diagnostico)     -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low px-gutter-desktop py-space-xl scroll-mt-24" id="diagnostico">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-primary text-on-primary font-bold">Módulo 09</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Troubleshooting &amp; Resolución de Incidencias</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Diagnóstico y Resolución de Errores Comunes</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Guía de contingencia para las tres fallas más frecuentes que enfrentan los técnicos de soporte al levantar máquinas virtuales en talleres educativos.
+        </p>
+</div>
+<!-- 3 Error Resolution Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Error 1 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-error font-bold">ERROR 01</span>
+<span class="material-symbols-outlined text-error text-[20px]">warning</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">"VT-x / AMD-V no está disponible" o solo muestra 32 bits</h3>
+<div class="p-2 rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-on-surface">Causa Raíz:</strong> Virtualización por hardware deshabilitada en el firmware UEFI de la placa base, o conflicto de reserva exclusiva con Hyper-V / Core Isolation en Windows.
+          </div>
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<span class="font-label-spec text-label-spec uppercase text-secondary font-bold">Solución Técnica Paso a Paso:</span>
+<ol class="font-body-sm text-body-sm text-on-surface-variant list-decimal list-inside flex flex-col gap-1">
+<li>Reinicia y presiona <kbd class="px-1 py-0.5 rounded bg-surface-container font-label-code text-label-code">F2</kbd> / <kbd class="px-1 py-0.5 rounded bg-surface-container font-label-code text-label-code">Del</kbd> para acceder a la BIOS/UEFI.</li>
+<li>En <strong class="text-on-surface">Advanced CPU</strong>, cambia Intel VT-x o AMD SVM a <strong class="text-secondary">Enabled</strong>.</li>
+<li>Guarda los cambios con <kbd class="px-1 py-0.5 rounded bg-surface-container font-label-code text-label-code">F10</kbd> y reinicia.</li>
+<li>Si persiste en Windows 11, desactiva Hyper-V ejecutando en CMD: <code class="font-label-code text-label-code text-[11px] block mt-1 p-1 bg-surface-container rounded">dism /Online /Disable-Feature /FeatureName:Microsoft-Hyper-V-All</code></li>
+</ol>
+</div>
+</div>
+<!-- Error 2 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-error font-bold">ERROR 02</span>
+<span class="material-symbols-outlined text-error text-[20px]">memory</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sistema anfitrión extremadamente lento o BSOD</h3>
+<div class="p-2 rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-on-surface">Causa Raíz:</strong> Sobre-asignación de recursos físicos (RAM o vCPU asignada en la zona roja de VirtualBox). El Host se queda sin memoria para el kernel.
+          </div>
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<span class="font-label-spec text-label-spec uppercase text-secondary font-bold">Solución Técnica Paso a Paso:</span>
+<ol class="font-body-sm text-body-sm text-on-surface-variant list-decimal list-inside flex flex-col gap-1">
+<li>Fuerza el apagado de la máquina virtual desde el menú de la ventana de VirtualBox.</li>
+<li>Abre <strong class="text-on-surface">Configuración &gt; Sistema</strong>.</li>
+<li>Reduce el control deslizante de RAM a un máximo del <strong class="text-secondary">50% de la RAM total física</strong> (ej: en 8 GB, dejar en 4096 MB).</li>
+<li>En la pestaña Procesador, reduce la asignación a <strong class="text-secondary">máximo 2 vCPUs</strong> para dejar núcleos libres al Host.</li>
+</ol>
+</div>
+</div>
+<!-- Error 3 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-highest text-error font-bold">ERROR 03</span>
+<span class="material-symbols-outlined text-error text-[20px]">wifi_off</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">La VM no tiene conexión a Internet o red inaccesible</h3>
+<div class="p-2 rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-on-surface">Causa Raíz:</strong> Modo Adaptador Puente fallando por política DHCP restrictiva en la red Wi-Fi o casilla "Cable conectado" desmarcada.
+          </div>
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<span class="font-label-spec text-label-spec uppercase text-secondary font-bold">Solución Técnica Paso a Paso:</span>
+<ol class="font-body-sm text-body-sm text-on-surface-variant list-decimal list-inside flex flex-col gap-1">
+<li>Ingresa a <strong class="text-on-surface">Configuración &gt; Red</strong> con la VM encendida o apagada.</li>
+<li>Despliega "Avanzadas" y asegura que <strong class="text-secondary">"Cable conectado"</strong> esté chequeado.</li>
+<li>Cambia el modo de red temporalmente a <strong class="text-secondary">NAT</strong> para comprobar si el hipervisor resuelve DHCP automáticamente.</li>
+<li>En la terminal de Ubuntu ejecuta: <code class="font-label-code text-label-code text-[11px] block mt-1 p-1 bg-surface-container rounded">sudo systemctl restart NetworkManager</code></li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 10. SECCIÓN EVALUACIÓN (#evaluacion)      -->
+<!-- ========================================== -->
+<section class="w-full bg-surface px-gutter-desktop py-space-xl scroll-mt-24" id="evaluacion">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold">Módulo 10</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Criterio 1.1 — Validación Formativa</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Cuestionario de Autoevaluación Técnica</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Comprueba tu dominio sobre los principios de hipervisores, balanceo de hardware y redes virtuales con este test interactivo de 5 preguntas.
+        </p>
+</div>
+<!-- Quiz Form Container -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg">
+<!-- Score & Progress Status -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-sm p-space-md rounded bg-surface-container-low">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[24px]">task_alt</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">5 Reactivos Técnicos</span>
+</div>
+<div class="font-label-code text-label-code px-3 py-1 rounded bg-surface-container-highest text-secondary font-bold" id="quizScoreBadge">
+            Puntaje: Pendiente de Envío
+          </div>
+</div>
+<form class="flex flex-col gap-space-lg" id="quizForm" onsubmit="event.preventDefault(); gradeTechnicalQuiz();">
+<!-- Pregunta 1 -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">1. ¿Por qué la "Regla de Oro" establece no asignar más del 50% de la memoria RAM física a una máquina virtual?</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-xs pt-space-xs">
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q1" type="radio" value="A"/>
+<span class="font-body-md text-body-md text-on-surface">A) Porque VirtualBox restringe por licencia el uso de más de 4 GB.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q1" type="radio" value="B"/>
+<span class="font-body-md text-body-md text-on-surface">B) Para no asfixiar el Sistema Operativo Anfitrión, evitando paginación excesiva en disco y congelamientos.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q1" type="radio" value="C"/>
+<span class="font-body-md text-body-md text-on-surface">C) Porque el sistema Linux no reconoce bloques superiores al 50%.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q1" type="radio" value="D"/>
+<span class="font-body-md text-body-md text-on-surface">D) Porque las CPUs pierden la aceleración VT-x si se supera el 40% de memoria.</span>
+</label>
+</div>
+<div class="hidden font-body-sm text-body-sm p-2 rounded" id="q1Feedback"></div>
+</div>
+<!-- Pregunta 2 -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">2. ¿Qué modo de red permite que la Máquina Virtual obtenga su propia dirección IP dentro de la misma subred física del router LAN?</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-xs pt-space-xs">
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q2" type="radio" value="A"/>
+<span class="font-body-md text-body-md text-on-surface">A) NAT (Network Address Translation).</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q2" type="radio" value="B"/>
+<span class="font-body-md text-body-md text-on-surface">B) Red Interna (Internal Network).</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q2" type="radio" value="C"/>
+<span class="font-body-md text-body-md text-on-surface">C) Adaptador Puente (Bridged Adapter).</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q2" type="radio" value="D"/>
+<span class="font-body-md text-body-md text-on-surface">D) Solo-Anfitrión (Host-Only Adapter).</span>
+</label>
+</div>
+<div class="hidden font-body-sm text-body-sm p-2 rounded" id="q2Feedback"></div>
+</div>
+<!-- Pregunta 3 -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">3. Si VirtualBox solo te permite crear máquinas virtuales de 32 bits, ¿cuál es el diagnóstico técnico prioritario?</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-xs pt-space-xs">
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q3" type="radio" value="A"/>
+<span class="font-body-md text-body-md text-on-surface">A) La extensión Intel VT-x o AMD-V está desactivada en la BIOS/UEFI de la placa base.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q3" type="radio" value="B"/>
+<span class="font-body-md text-body-md text-on-surface">B) El archivo ISO de Ubuntu está dañado y requiere re-descarga.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q3" type="radio" value="C"/>
+<span class="font-body-md text-body-md text-on-surface">C) El disco duro VDI debe crearse en formato de Tamaño Fijo.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q3" type="radio" value="D"/>
+<span class="font-body-md text-body-md text-on-surface">D) El sistema host carece de tarjeta gráfica con soporte OpenGL 3.0.</span>
+</label>
+</div>
+<div class="hidden font-body-sm text-body-sm p-2 rounded" id="q3Feedback"></div>
+</div>
+<!-- Pregunta 4 -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">4. ¿Cuál es el rol primordial de las VirtualBox Guest Additions en el sistema operativo invitado?</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-xs pt-space-xs">
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q4" type="radio" value="A"/>
+<span class="font-body-md text-body-md text-on-surface">A) Convertir el hipervisor de Tipo 2 en un hipervisor Bare-Metal de Tipo 1.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q4" type="radio" value="B"/>
+<span class="font-body-md text-body-md text-on-surface">B) Proveer drivers para optimizar pantalla dinámica, carpetas compartidas y portapapeles bidireccional.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q4" type="radio" value="C"/>
+<span class="font-body-md text-body-md text-on-surface">C) Reemplazar el kernel Linux oficial de Ubuntu por un microkernel propietario.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q4" type="radio" value="D"/>
+<span class="font-body-md text-body-md text-on-surface">D) Aumentar la memoria RAM física instalada en la placa madre del Host.</span>
+</label>
+</div>
+<div class="hidden font-body-sm text-body-sm p-2 rounded" id="q4Feedback"></div>
+</div>
+<!-- Pregunta 5 -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">5. ¿Cuál es la mayor ventaja de capturar un "Snapshot" (Instantánea) antes de instalar un software experimental?</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-xs pt-space-xs">
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q5" type="radio" value="A"/>
+<span class="font-body-md text-body-md text-on-surface">A) Acelera la velocidad de descarga de la red local.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q5" type="radio" value="B"/>
+<span class="font-body-md text-body-md text-on-surface">B) Permite revertir el estado del sistema al punto exacto anterior en segundos si ocurre un fallo.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q5" type="radio" value="C"/>
+<span class="font-body-md text-body-md text-on-surface">C) Reduce el tamaño del archivo VDI a 0 MB permanentemente.</span>
+</label>
+<label class="p-space-sm rounded bg-surface-container-low hover:bg-surface-container cursor-pointer flex items-center gap-space-xs transition-colors">
+<input class="accent-secondary" name="q5" type="radio" value="D"/>
+<span class="font-body-md text-body-md text-on-surface">D) Elimina la necesidad de autenticarse con credenciales de superusuario 'sudo'.</span>
+</label>
+</div>
+<div class="hidden font-body-sm text-body-sm p-2 rounded" id="q5Feedback"></div>
+</div>
+<!-- Submit Action -->
+<div class="pt-space-xs flex items-center gap-space-sm">
+<button class="font-ui-action text-ui-action px-space-lg py-3 rounded bg-primary text-on-primary hover:bg-primary-container transition-all flex items-center gap-space-xs shadow-sm" type="submit">
+<span class="material-symbols-outlined text-[20px]">grading</span>
+<span>Comprobar Respuestas Técnicas</span>
+</button>
+<button class="font-ui-action text-ui-action px-space-md py-3 rounded bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" onclick="resetQuizState()" type="button">
+              Reiniciar
+            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 11. SECCIÓN BIBLIOGRAFÍA (#bibliografia)  -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low px-gutter-desktop py-space-xl scroll-mt-24" id="bibliografia">
+<div class="w-full max-w-[1600px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-primary text-on-primary font-bold">Módulo 11</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Fuentes Formales y Transparencia Académica</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Bibliografía Oficial y Marco de Transparencia</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Documentación técnica internacional y marcos curriculares nacionales de referencia para la especialidad técnica.
+        </p>
+</div>
+<!-- Bibliography Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-secondary font-bold">ORACLE CORP.</span>
+<span class="font-label-code text-label-code text-on-surface-variant">2024 / 2025</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Oracle VM VirtualBox® User Manual</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Documentación técnica integral de arquitectura de hipervisores de Tipo 2, gestión de controladores VDI/VHD/VMDK, perfiles de virtualización y sintaxis de línea de comandos CLI <code class="font-label-code text-label-code">VBoxManage</code>.
+          </p>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-secondary font-bold">MINEDUC CHILE</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Marco Curricular TP</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Bases Curriculares Educación Media Técnico Profesional</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Sector Tecnología y Comunicaciones — Especialidad Programación. Módulo formativo: Instalación y Configuración de Sistemas Operativos y Redes Locales (Objetivo de Aprendizaje 1 / Aprendizaje Esperado 1, Criterio 1.1).
+          </p>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-secondary font-bold">CANONICAL LTD.</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Ubuntu Noble Numbat</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ubuntu 24.04 LTS Installation &amp; System Administration Guide</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Requisitos de sistema operativo cliente para estaciones x86_64, compilación de módulos DKMS para kernel Linux y configuración de interfaces de red con Netplan y NetworkManager.
+          </p>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-secondary font-bold">MICROSOFT LEARN</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Documentación Técnica</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Virtualization Concepts &amp; Architecture Reference</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Principios de aislamiento de hardware, compatibilidad de plataformas de virtualización anidadas y gestión de coexistencia entre subsistemas Hyper-V y software de terceros.
+          </p>
+</div>
+</div>
+<!-- Pedagogy & AI Transparency Box -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[24px]">psychology</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Declaración de Transparencia y Uso Pedagógico de IA</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Este sitio web educativo y laboratorio guiado fue estructurado y desarrollado por los estudiantes <strong class="text-on-surface">Javier y Samir (Grupo 2, 3.º Medio Programación TP)</strong>. Se utilizaron modelos de inteligencia artificial como herramientas de asistencia metodológica y prototipado frontend para la optimización de código semántico HTML5, maquetación con Tailwind CSS y estructuración de reactivos formativos, bajo la continua validación conceptual y técnica de los estudiantes y el docente guía del módulo formativo.
+        </p>
+<div class="pt-space-xs flex flex-wrap items-center gap-space-xs font-label-spec text-label-spec text-on-surface-variant">
+<span class="px-2 py-1 rounded bg-surface-container font-semibold uppercase">Ética Digital &amp; Aprendizaje Activo</span>
+<span>•</span>
+<span>Especialidad de Programación — 2025</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Vanilla JS Interactive Client Logic -->
+<script>
+  // Lab Simulator Logic
+  function updateLabSimulation() {
+    const ramVal = parseInt(document.getElementById('ramInputSlider').value);
+    const ramDisplay = document.getElementById('ramDisplayVal');
+    const vcpuVal = parseInt(document.getElementById('vcpuSelect').value);
+    const diskType = document.getElementById('diskTypeSelect').value;
+    const netMode = document.getElementById('netModeSelect').value;
+
+    const gbVal = (ramVal / 1024).toFixed(1);
+    ramDisplay.textContent = ramVal + " MB (" + gbVal + " GB)";
+
+    const verdictCard = document.getElementById('simVerdictCard');
+    const verdictTitle = document.getElementById('verdictTitle');
+    const verdictBadge = document.getElementById('verdictBadge');
+    const verdictDesc = document.getElementById('verdictDesc');
+    const verdictIcon = document.getElementById('verdictIcon');
+    const verdictIconWrap = document.getElementById('verdictIconWrap');
+
+    // Analysis Rules
+    if (ramVal > 4096 || vcpuVal >= 4) {
+      // Danger / Red Zone
+      verdictTitle.textContent = "Alerta: Asignación Inviable (Peligro de Congelamiento)";
+      verdictBadge.textContent = "ZONA ROJA";
+      verdictBadge.className = "font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-error-container text-on-error-container font-bold";
+      verdictDesc.textContent = "Has asignado más del 50% de la RAM del Host o copado el 100% de los núcleos físicos de CPU. Esto provocará que el sistema operativo anfitrión quede sin recursos para su propio kernel, ralentizando el mouse y arriesgando un pantallazo azul (BSOD).";
+      verdictIcon.textContent = "dangerous";
+      verdictIconWrap.className = "w-12 h-12 rounded bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0";
+    } else if (ramVal > 3072 && vcpuVal === 3) {
+      // Caution / Yellow Zone
+      verdictTitle.textContent = "Precaución: Balance Ajustado";
+      verdictBadge.textContent = "ZONA AMARILLA";
+      verdictBadge.className = "font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-bold";
+      verdictDesc.textContent = "La VM funcionará, pero el sistema anfitrión podría presentar micro-tirones si se ejecutan navegadores pesados al mismo tiempo. Se recomienda bajar a 2 vCPUs para mantener estabilidad óptima.";
+      verdictIcon.textContent = "warning";
+      verdictIconWrap.className = "w-12 h-12 rounded bg-surface-container-high text-on-surface flex items-center justify-center flex-shrink-0";
+    } else {
+      // Optimal / Green Zone
+      verdictTitle.textContent = "Configuración Óptima (Cumple Criterio 1.1)";
+      verdictBadge.textContent = "ESTABLE Y SEGURO";
+      verdictBadge.className = "font-label-spec text-label-spec uppercase px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold";
+      verdictDesc.textContent = "Excelente equilibrio técnico: la VM cuenta con recursos adecuados para un rendimiento fluido de Ubuntu 24.04, mientras el Host retiene memoria y núcleos suficientes para su funcionamiento impecable.";
+      verdictIcon.textContent = "check_circle";
+      verdictIconWrap.className = "w-12 h-12 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0";
+    }
+  }
+
+  function runSimulatedDiagnostics() {
+    updateLabSimulation();
+    const consoleLog = document.getElementById('consoleTerminalLog');
+    const ramVal = document.getElementById('ramInputSlider').value;
+    const vcpuVal = document.getElementById('vcpuSelect').value;
+    const netMode = document.getElementById('netModeSelect').value.toUpperCase();
+    const diskType = document.getElementById('diskTypeSelect').value === 'dynamic' ? 'Sparse-Dynamic' : 'Preallocated-Fixed';
+
+    const timestamp = new Date().toLocaleTimeString();
+    
+    let netIp = "10.0.2.15/24 via NAT";
+    if (netMode === "BRIDGED") netIp = "192.168.1.145/24 (LAN Router)";
+    if (netMode === "INTERNAL") netIp = "192.168.56.2 (Host Isolated)";
+
+    const newEntries = `
+      <span class="text-tertiary-fixed">[${timestamp}] -- RECONFIGURING HYPERVISOR METRICS --</span>
+      <span class="text-on-primary-container">&gt; Allocating memory: ${ramVal} MB ... OK</span>
+      <span class="text-on-primary-container">&gt; Configuring SMP Cores: ${vcpuVal} vCPUs ... OK</span>
+      <span class="text-on-primary-container">&gt; Storage medium VDI: ${diskType} on bus SATA #0 ... OK</span>
+      <span class="text-secondary-container">&gt; Network interface attached: mode ${netMode} -&gt; Assigned: ${netIp}</span>
+      <span class="text-secondary-fixed font-bold">&gt; Diagnostic test completed: VM ready to boot successfully.</span>
+    `;
+
+    consoleLog.innerHTML = newEntries;
+    consoleLog.scrollTop = consoleLog.scrollHeight;
+  }
+
+  // Quiz Evaluation Logic
+  function gradeTechnicalQuiz() {
+    const correctAnswers = {
+      q1: "B",
+      q2: "C",
+      q3: "A",
+      q4: "B",
+      q5: "B"
+    };
+
+    const feedbackTexts = {
+      q1: {
+        correct: "¡Correcto! El Host requiere suficiente RAM para el kernel del sistema y aplicaciones activas.",
+        incorrect: "Incorrecto. La razón técnica es evitar que el Sistema Anfitrión quede desprovisto de memoria y entre en paginación masiva."
+      },
+      q2: {
+        correct: "¡Correcto! El modo Adaptador Puente (Bridged) vincula la vNIC a la placa física para recibir su propia IP local del router.",
+        incorrect: "Incorrecto. Solo el modo Adaptador Puente (Bridged) le otorga a la VM presencia directa en la subred física externa."
+      },
+      q3: {
+        correct: "¡Correcto! La virtualización por hardware en el firmware BIOS/UEFI (VT-x / AMD-V) es obligatoria para 64 bits.",
+        incorrect: "Incorrecto. Cuando VirtualBox solo lista 32 bits, la causa inequívoca es la desactivación de VT-x/AMD-V en BIOS o bloqueo de Hyper-V."
+      },
+      q4: {
+        correct: "¡Correcto! Las Guest Additions inyectan los módulos del kernel para soporte gráfico acelerado, pantalla completa y portapapeles.",
+        incorrect: "Incorrecto. Su función es actuar como drivers especializados de integración entre el sistema anfitrión y el invitado."
+      },
+      q5: {
+        correct: "¡Correcto! Un Snapshot congela el estado completo de RAM y disco, permitiendo revertir fallos en segundos.",
+        incorrect: "Incorrecto. La ventaja técnica es la capacidad de deshacer modificaciones catastróficas y regresar al estado base inmediatamente."
+      }
+    };
+
+    let score = 0;
+    const form = document.getElementById('quizForm');
+
+    for (let i = 1; i <= 5; i++) {
+      const qKey = 'q' + i;
+      const selected = form[qKey]?.value;
+      const feedbackDiv = document.getElementById(qKey + 'Feedback');
+
+      feedbackDiv.classList.remove('hidden');
+
+      if (selected === correctAnswers[qKey]) {
+        score++;
+        feedbackDiv.className = "font-body-sm text-body-sm p-2 rounded bg-surface-container-high text-secondary font-semibold";
+        feedbackDiv.textContent = feedbackTexts[qKey].correct;
+      } else {
+        feedbackDiv.className = "font-body-sm text-body-sm p-2 rounded bg-error-container text-on-error-container font-semibold";
+        feedbackDiv.textContent = feedbackTexts[qKey].incorrect;
+      }
+    }
+
+    const badge = document.getElementById('quizScoreBadge');
+    badge.textContent = "Puntaje Obtenido: " + score + " / 5 (" + ((score / 5) * 100) + "%)";
+    if (score >= 4) {
+      badge.className = "font-label-code text-label-code px-3 py-1 rounded bg-secondary-container text-on-secondary-container font-bold";
+    } else {
+      badge.className = "font-label-code text-label-code px-3 py-1 rounded bg-error-container text-on-error-container font-bold";
+    }
+  }
+
+  function resetQuizState() {
+    const form = document.getElementById('quizForm');
+    form.reset();
+    for (let i = 1; i <= 5; i++) {
+      const feedbackDiv = document.getElementById('q' + i + 'Feedback');
+      if (feedbackDiv) {
+        feedbackDiv.classList.add('hidden');
+        feedbackDiv.textContent = "";
+      }
+    }
+    const badge = document.getElementById('quizScoreBadge');
+    badge.textContent = "Puntaje: Pendiente de Envío";
+    badge.className = "font-label-code text-label-code px-3 py-1 rounded bg-surface-container-highest text-secondary font-bold";
+  }
+</script></main><footer class="w-full bg-surface-container-low py-space-xl mt-space-xl shadow-[0_-1px_6px_rgba(0,0,0,0.02)]"><div class="w-full max-w-[1600px] mx-auto px-gutter-desktop"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-lg mb-space-lg"><div class="md:col-span-2 flex flex-col gap-space-xs"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm font-bold text-on-surface">VirtualBox Lab</span><span class="font-label-spec text-label-spec uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-semibold">MINEDUC TP 2025</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">Módulo Formativo: Instalación y Configuración de Sistemas Operativos y Virtualización. Especialidad de Programación — 3.° Medio Técnico Profesional. Diseñado bajo especificaciones de hipervisores de Tipo 2 (Oracle VM VirtualBox) y estándares curriculares chilenos OA1/AE1.</p></div><div><span class="font-label-spec text-label-spec uppercase font-bold text-on-surface block mb-space-sm">Módulo &amp; Estructura</span><ul class="flex flex-col gap-1 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-on-surface transition-colors" data-path="fundamentos" href="#">Fundamentos Teóricos &amp; VT-x</a></li><li><a class="hover:text-on-surface transition-colors" data-path="tutorial" href="#">Guía Paso a Paso de Despliegue</a></li><li><a class="hover:text-on-surface transition-colors" data-path="laboratorio" href="#">Topología de Red &amp; Asignación</a></li><li><a class="hover:text-on-surface transition-colors" data-path="evaluacion" href="#">Rúbrica de Desempeño Criterio 1.1</a></li></ul></div><div><span class="font-label-spec text-label-spec uppercase font-bold text-on-surface block mb-space-sm">Información Técnica</span><div class="flex flex-col gap-1 font-label-code text-label-code text-on-surface-variant"><span>Hypervisor: VirtualBox 7.0.x</span><span>Arquitectura: x86_64 / EFI</span><span>Equipo: Javier &amp; Samir (G2)</span><span>Revisión: OA1-AE1-v2.4</span></div></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-label-spec text-label-spec"><div class="flex items-center gap-space-xs"><span>© 2025 Educación Media Técnico Profesional — Mineduc Chile.</span><span>•</span><span>Licencia CC BY-NC-SA 4.0</span></div><div class="flex items-center gap-space-md"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">verified</span>Validado por Docencia TP</span><span>Ambiente de Práctica Virtual</span></div></div></div></footer></body></html>
